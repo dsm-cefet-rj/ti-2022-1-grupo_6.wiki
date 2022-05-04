@@ -19,4 +19,3 @@ Caso deseje efetuar a compra, deverá realizar o pagamento online e após isso a
 * Produto
 * Carrinho
 * Favoritos
-### Protótipos de Telas
