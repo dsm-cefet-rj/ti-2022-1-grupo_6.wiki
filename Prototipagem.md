@@ -12,8 +12,13 @@ Caso deseje efetuar a compra, deverá realizar o pagamento online e após isso a
 ### Casos de Uso
 * Manter produtos (CRUD)
 * Manter Pedido (CRUD)
-* Manter Carrinho (CRUD)
-* Manter Favoritos (CRUD)
+* Adicionar Item ao Carrinho
+* Remover Item do Carrinho
+* Favoritar um produto
+* Desfavoritar um produto
+* Realizar pagamento online
+* Enviar Pergunta
+* Responder uma Pergunta
 ### Entidades
 * Pedido
 * Produto
