@@ -20,6 +20,7 @@ Caso deseje efetuar a compra, deverá realizar o pagamento online e após isso a
 * Enviar Pergunta
 * Responder uma Pergunta
 ### Entidades
+* Usuário (cliente e vendedor)
 * Pedido
 * Produto
 * Carrinho
