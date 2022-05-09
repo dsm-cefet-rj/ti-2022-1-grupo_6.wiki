@@ -1,5 +1,3 @@
-# Iniciação do Projeto
- 
 ## Custo Desenvolvedores:
  
 O salário médio de um desenvolvedor é de R$ 4.502,29 em uma empresa pequena. [fonte](https://www.educamaisbrasil.com.br/cursos-e-faculdades/desenvolvimento-de-software/salario-de-desenvolvedor-de-software-carreira). Então, o custo de desenvolvimento de software é de R$ 4.502,29 * 4 meses = R$ 18.009,16 por desenvolvedor. Formando um equipe de 4 o custo é R$ 72.036,64.
