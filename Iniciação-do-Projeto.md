@@ -1,10 +1,6 @@
-## Custo Desenvolvedores:
+## Custo Desenvolvedores e Gestores:
  
-O salário médio de um desenvolvedor é de R$ 1.500,00 em uma empresa pequena. [fonte](https://www.educamaisbrasil.com.br/cursos-e-faculdades/desenvolvimento-de-software/salario-de-desenvolvedor-de-software-carreira). Então, o custo de desenvolvimento de software é de R$ 1.500,00 * 4 meses = R$ 6.000,00 por desenvolvedor. Formando um equipe de 4 o custo é R$ 24.000,00.
- 
-##  Custo Gestores:
- 
-O salário médio de um gestor é de R$ 1.900,00 em uma empresa pequena. Então, o custo de gestão é de R$  1.900,00 * 4 meses = R$ 7.600,00, e sendo 3 gestores o custo total é R$ 22.800,00
+O salário médio de um desenvolvedor é de R$ 1.500,00 em uma empresa pequena. [fonte](https://www.educamaisbrasil.com.br/cursos-e-faculdades/desenvolvimento-de-software/salario-de-desenvolvedor-de-software-carreira). Então, o custo de desenvolvimento de software é de R$ 1.500,00 * 4 meses = R$ 6.000,00 por desenvolvedor. Formando um equipe de 4 o custo é R$ 24.000, a partir do payback os socios retirarão o pró-labore.
  
 ![image](https://user-images.githubusercontent.com/53785487/167514103-965f2456-7387-4b84-aaaa-1db3ef532701.png)
 
