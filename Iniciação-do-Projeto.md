@@ -130,7 +130,7 @@ IBC:	4,22
     * Usuário pode ser comprador e vendedor com a mesma conta.
     * Disponibilização de informações sobre produtos, com foco nos destaques.
     * Entrega de dados atualizados sobre o mercado.  
-    * Taxas iniciais baixas comparadas ao mercado.
+    * Taxas iniciais baixas comparadas ao mercado. (Inicialmente, principalmente)
   
 
 ### Riscos
@@ -138,4 +138,6 @@ IBC:	4,22
     * Concorrência de outras lojas parecidas e bem estabelecidos no mercado como Magazine Luíza e Olx.
     * Difícil migração de clientes que utilizam o serviço de concorrentes. 
     * Dificuldade nas primeiras vendas.
-    * 
+    * Possibilidade de levar calote. (Parecido com o caso das imobiliárias)
+    * Efetividade da equipe de desenvolvimento.
+    * Estabilidade do Servidor.
