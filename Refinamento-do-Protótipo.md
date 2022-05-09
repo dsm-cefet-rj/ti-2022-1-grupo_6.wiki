@@ -5,9 +5,9 @@
 | Manter Produto | CRUD | | | |
 | Manter Pedido | | CRUD | | |
 | Adicionar ao Carrinho | | | C | |
-| Remover do Carrinho | | | R | |
+| Remover do Carrinho | | | D | |
 | Adicionar Favorito | | | | C |
-| Remover Favorito | | | | R |
+| Remover Favorito | | | | D |
 | Realizar Pagamento | | | C | |
 | Enviar Pergunta | C | | | |
 | Responder Pergunta | C | | | |
