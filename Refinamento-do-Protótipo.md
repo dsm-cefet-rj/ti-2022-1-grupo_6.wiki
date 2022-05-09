@@ -53,7 +53,8 @@
 17. Atualizar Favoritos
 
 ## Divisão de Responsáveis por Entidade
-
+| Entidade | Responsável |
+| -------- | ----------- |
 | Produtos | Felipe Nieto |
 | Pedidos | Thiago André  |
 | Carrinho | Marcus Vinicius  |
