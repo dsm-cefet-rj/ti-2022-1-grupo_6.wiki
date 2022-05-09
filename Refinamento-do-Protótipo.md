@@ -51,3 +51,10 @@
 15. Atualizar Produto
 16. Atualizar Pedido
 17. Atualizar Favoritos
+
+## Divisão de Responsáveis por Entidade
+
+| Produtos | Felipe Nieto |
+| Pedidos | Thiago André  |
+| Carrinho | Marcus Vinicius  |
+| Favoritos | Gabriel Rodrigues |
