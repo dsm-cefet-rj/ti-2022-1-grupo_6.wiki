@@ -6,8 +6,7 @@
 | Manter Pedido | | CRUD | | |
 | Adicionar ao Carrinho | | | C | |
 | Remover do Carrinho | | | D | |
-| Adicionar Favorito | | | | C |
-| Remover Favorito | | | | D |
+| Manter Favoritos | | | | CRUD |
 | Realizar Pagamento | | | C | |
 | Enviar Pergunta | C | | | |
 | Responder Pergunta | C | | | |
@@ -26,8 +25,10 @@
 | Deletar Pedido | | | X |
 | Adicionar ao Carrinho | X | | X |
 | Remover do Carrinho | X | | X |
-| Adicionar Favorito | X | | X |
-| Remover Favorito | X | | X |
+| Adicionar Favoritos | X | | X |
+| Ler Favoritos | X | | X |
+| Deletar Favoritos | X | | X |
+| Atualizar Favoritos | X | | X |
 | Realizar Pagamento | X | | X |
 | Enviar Pergunta | X | | X |
 | Responder Pergunta | | X | X |
