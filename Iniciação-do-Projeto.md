@@ -33,22 +33,22 @@ O payback acontecerá no mês 14.
 
 ### Benefícios
 
-    - O usuário poderá encontrar produtos eletrônicos com mais facilidade.
-    - O usuário poderá vender produtos eletrônicos com mais facilidade.
-    - Foco na experiência do usuário devido a TechBuy ser nichada.
-    - Atendimento especializado e atencioso, com foco na criação de relacionamentos.
-    - Controle do pagamento, gerando maior segurança para o vendedor.
-    - Usuário pode ser comprador e vendedor com a mesma conta.
-    - Disponibilização de informações sobre produtos, com foco nos destaques.
-    - Entrega de dados atualizados sobre o mercado.  
-    - Taxas iniciais baixas comparadas ao mercado. (Inicialmente, principalmente)
+- O usuário poderá encontrar produtos eletrônicos com mais facilidade.
+- O usuário poderá vender produtos eletrônicos com mais facilidade.
+- Foco na experiência do usuário devido a TechBuy ser nichada.
+- Atendimento especializado e atencioso, com foco na criação de relacionamentos.
+- Controle do pagamento, gerando maior segurança para o vendedor.
+- Usuário pode ser comprador e vendedor com a mesma conta.
+- Disponibilização de informações sobre produtos, com foco nos destaques.
+- Entrega de dados atualizados sobre o mercado.  
+- Taxas iniciais baixas comparadas ao mercado. (Inicialmente, principalmente)
   
 
 ### Riscos
 
-    - Concorrência de outras lojas parecidas e bem estabelecidos no mercado como Magazine Luíza e Olx.
-    - Difícil migração de clientes que utilizam o serviço de concorrentes. 
-    - Dificuldade nas primeiras vendas.
-    - Possibilidade de levar calote. (Parecido com o caso das imobiliárias)
-    - Efetividade da equipe de desenvolvimento.
-    - Estabilidade do Servidor.
+- Concorrência de outras lojas parecidas e bem estabelecidos no mercado como Magazine Luíza e Olx.
+- Difícil migração de clientes que utilizam o serviço de concorrentes. 
+- Dificuldade nas primeiras vendas.
+- Possibilidade de levar calote. (Parecido com o caso das imobiliárias)
+- Efetividade da equipe de desenvolvimento.
+- Estabilidade do Servidor.
