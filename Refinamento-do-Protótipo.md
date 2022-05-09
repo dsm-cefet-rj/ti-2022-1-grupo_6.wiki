@@ -25,10 +25,10 @@
 | Deletar Pedido | | | X |
 | Adicionar ao Carrinho | X | | X |
 | Remover do Carrinho | X | | X |
-| Adicionar Favoritos | X | | X |
+| Criar Favoritos | X | | X |
 | Ler Favoritos | X | | X |
-| Deletar Favoritos | X | | X |
 | Atualizar Favoritos | X | | X |
+| Deletar Favoritos | X | | X |
 | Realizar Pagamento | X | | X |
 | Enviar Pergunta | X | | X |
 | Responder Pergunta | | X | X |
@@ -37,15 +37,17 @@
 1. Criar Produto
 2. Adicionar ao Carrinho
 3. Criar Pedido
-4. Adicionar Favorito
+4. Criar Favorito
 5. Ler Produto
 6. Enviar Pergunta
 7. Responder Pergunta
 8. Ler Pedido
 9. Realizar Pagamento
-10. Deletar Produto
-11. Deletar Pedido
-12. Remover do Carrinho
-13. Remover Favorito
-14. Atualizar Produto
-15. Atualizar Pedido
+10. Ler Favoritos
+11. Deletar Produto
+12. Deletar Pedido
+13. Remover do Carrinho
+14. Deletar Favoritos
+15. Atualizar Produto
+16. Atualizar Pedido
+17. Atualizar Favoritos
