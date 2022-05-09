@@ -4,8 +4,7 @@
 | -------------- | ------- | ------ | -------- | -------- |
 | Manter Produto | CRUD | | | |
 | Manter Pedido | | CRUD | | |
-| Adicionar ao Carrinho | | | C | |
-| Remover do Carrinho | | | D | |
+| Manter Carrinho | | | CRUD | |
 | Manter Favoritos | | | | CRUD |
 | Realizar Pagamento | | | C | |
 | Enviar Pergunta | C | | | |
@@ -23,8 +22,10 @@
 | Ler Pedido | X | | X |
 | Atualizar Pedido | | | X |
 | Deletar Pedido | | | X |
-| Adicionar ao Carrinho | X | | X |
-| Remover do Carrinho | X | | X |
+| Criar Carrinho | X | | X |
+| Ler Carrinho | X | | X |
+| Atualizar Carrinho | X | | X |
+| Deletar Carrinho | X | | X |
 | Criar Favoritos | X | | X |
 | Ler Favoritos | X | | X |
 | Atualizar Favoritos | X | | X |
@@ -42,15 +43,17 @@
 6. Enviar Pergunta
 7. Responder Pergunta
 8. Ler Pedido
-9. Realizar Pagamento
-10. Ler Favoritos
-11. Deletar Produto
-12. Deletar Pedido
-13. Remover do Carrinho
-14. Deletar Favoritos
-15. Atualizar Produto
-16. Atualizar Pedido
-17. Atualizar Favoritos
+9. Ler Carrinho
+10. Realizar Pagamento
+11. Ler Favoritos
+12. Atualizar Produto
+13. Atualizar Pedido
+14. Atualizar Carrinho
+15. Atualizar Favoritos
+16. Deletar Produto
+17. Deletar Pedido
+18. Deletar Carrinho
+19. Deletar Favoritos
 
 ## Divisão de Responsáveis por Entidade
 | Entidade | Responsável |
