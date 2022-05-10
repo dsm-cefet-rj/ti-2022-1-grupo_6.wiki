@@ -18,20 +18,20 @@
 | Ler Produto | X | X | X |
 | Atualizar Produto | | X | X |
 | Deletar Produto | | X | X |
-| Criar Pedido | X | | X |
-| Ler Pedido | X | | X |
+| Criar Pedido | X | X | X |
+| Ler Pedido | X | X | X |
 | Atualizar Pedido | | | X |
 | Deletar Pedido | | | X |
-| Criar Carrinho | X | | X |
-| Ler Carrinho | X | | X |
-| Atualizar Carrinho | X | | X |
-| Deletar Carrinho | X | | X |
-| Criar Favoritos | X | | X |
-| Ler Favoritos | X | | X |
+| Criar Carrinho | X | X | X |
+| Ler Carrinho | X | X | X |
+| Atualizar Carrinho | X | X | X |
+| Deletar Carrinho | X | X | X |
+| Criar Favoritos | X | X | X |
+| Ler Favoritos | X | X| X |
 | Atualizar Favoritos | X | | X |
-| Deletar Favoritos | X | | X |
+| Deletar Favoritos | X | X | X |
 | Realizar Pagamento | X | | X |
-| Enviar Pergunta | X | | X |
+| Enviar Pergunta | X | X| X |
 | Responder Pergunta | | X | X |
 
 ## Prioridade dos Requisitos
