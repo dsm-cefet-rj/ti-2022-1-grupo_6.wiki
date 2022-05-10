@@ -28,9 +28,9 @@
 | Deletar Carrinho | X | X | X |
 | Criar Favoritos | X | X | X |
 | Ler Favoritos | X | X| X |
-| Atualizar Favoritos | X | | X |
+| Atualizar Favoritos | X | X | X |
 | Deletar Favoritos | X | X | X |
-| Realizar Pagamento | X | | X |
+| Realizar Pagamento | X | X | X |
 | Enviar Pergunta | X | X| X |
 | Responder Pergunta | | X | X |
 
