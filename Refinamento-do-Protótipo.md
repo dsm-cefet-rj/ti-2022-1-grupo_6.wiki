@@ -14,7 +14,7 @@
 
 | Funcionalidade | Cliente | Vendedor | Administrador |
 | -------------- | ------- | -------- | ------------- |
-| Criar Produto | | X | X |
+| Criar Produto | X | X | X |
 | Ler Produto | X | X | X |
 | Atualizar Produto | | X | X |
 | Deletar Produto | | X | X |
