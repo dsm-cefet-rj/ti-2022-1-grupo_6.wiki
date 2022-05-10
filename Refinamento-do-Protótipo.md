@@ -7,8 +7,8 @@
 | Manter Carrinho | | | CRUD | |
 | Manter Favoritos | | | | CRUD |
 | Realizar Pagamento | | | UD | |
-| Enviar Pergunta | C | | | |
-| Responder Pergunta | C | | | |
+| Enviar Pergunta | U | | | |
+| Responder Pergunta | U | | | |
 
 ## Matriz Perfil x Funcionalidade
 
