@@ -14,7 +14,6 @@ Caso deseje efetuar a compra, deverá realizar o pagamento online e após isso a
 * Manter Pedido (CRUD)
 * Manter Carrinho (CRUD)
 * Manter Favoritos (CRUD)
-* Realizar pagamento online
 * Enviar Pergunta
 * Responder uma Pergunta
 ### Entidades
