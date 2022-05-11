@@ -6,7 +6,6 @@
 | Manter Pedido | | CRUD | | |
 | Manter Carrinho | | | CRUD | |
 | Manter Favoritos | | | | CRUD |
-| Realizar Pagamento | | | UD | |
 | Enviar Pergunta | U | | | |
 | Responder Pergunta | U | | | |
 
