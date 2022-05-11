@@ -29,7 +29,6 @@
 | Ler Favoritos | X | X| X |
 | Atualizar Favoritos | X | X | X |
 | Deletar Favoritos | X | X | X |
-| Realizar Pagamento | X | X | X |
 | Enviar Pergunta | X | X| X |
 | Responder Pergunta | | X | X |
 
@@ -43,16 +42,15 @@
 7. Responder Pergunta
 8. Ler Pedido
 9. Ler Carrinho
-10. Realizar Pagamento
-11. Ler Favoritos
-12. Atualizar Produto
-13. Atualizar Pedido
-14. Atualizar Carrinho
-15. Atualizar Favoritos
-16. Deletar Produto
-17. Deletar Pedido
-18. Deletar Carrinho
-19. Deletar Favoritos
+10. Ler Favoritos
+11. Atualizar Produto
+12. Atualizar Pedido
+13. Atualizar Carrinho
+14. Atualizar Favoritos
+15. Deletar Produto
+16. Deletar Pedido
+17. Deletar Carrinho
+18. Deletar Favoritos
 
 ## Divisão de Responsáveis por Entidade
 | Entidade | Responsável |
