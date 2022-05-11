@@ -6,16 +6,14 @@ Nos dias atuais, o acesso a tecnologia se tornou essencial, desde comprar comida
 Primeiro o usuário cadastra o dispositivo eletrônico que deseja vender, juntamente com o preço, quantidade disponível, estado do produto (novo ou usado) e a descrição do produto.
 O usuário que desejar encontrar um produto poderá buscá-lo pela barra de pesquisa, podendo filtrar os resultados pelo estado do produto e pelas categorias.
 Caso o usuário encontre o produto, poderá fazer perguntas na sessão de perguntas.
-O usuário poderá marcar um item como “favorito”, para poder adicioná-lo a uma lista de desejos.
+O usuário poderá criar uma ou varias listas de desejos para adicionar um ou vários produtos da forma que preferir.
 Caso deseje efetuar a compra, deverá realizar o pagamento online e após isso abrirá um chat para combinar local e forma de entrega.
 ## Casos de Uso e Entidades
 ### Casos de Uso
 * Manter produtos (CRUD)
 * Manter Pedido (CRUD)
-* Adicionar Item ao Carrinho
-* Remover Item do Carrinho
-* Favoritar um produto
-* Desfavoritar um produto
+* Manter Carrinho (CRUD)
+* Manter Favoritos (CRUD)
 * Realizar pagamento online
 * Enviar Pergunta
 * Responder uma Pergunta
