@@ -12,24 +12,24 @@ O salário médio de um desenvolvedor é de R$ 1.500,00 em uma empresa pequena. 
  
 O marketing será feito através de uma campanha através do Google Adwords, feito nas pesquisas feitas no google. O custo de marketing é de R$ 480,00 por mês, atraindo 4000 cliques mensais.
 
-![image](https://user-images.githubusercontent.com/53785487/167513801-4db3d109-f297-4973-bb36-2c843734381e.png)
+![image](https://user-images.githubusercontent.com/53785487/168687742-d1de2ae1-1bb2-4b46-92bf-95ab28fd5333.png)
 
 ## Ganhos	
 
-![image](https://user-images.githubusercontent.com/53785487/167513856-6bd087f7-6a1b-44bf-baf6-0fd1ec33bf1f.png)
+![image](https://user-images.githubusercontent.com/53785487/168687913-88a1e6dd-4f44-4a97-95ef-3e083be8431a.png)
 
 
 ## Valor Presente Líquido		
 
-![image](https://user-images.githubusercontent.com/53785487/167513909-a9bc22f7-644c-491e-9fec-ddc1ed780f23.png)
+![image](https://user-images.githubusercontent.com/53785487/168688046-34b1d4f8-81d6-46a4-8744-38a62421c0c6.png)
 
 O payback acontecerá no mês 14.
 
 #### Total até o mês do Payback		
 
-![image](https://user-images.githubusercontent.com/53785487/167514014-0b840891-1f60-440e-8fb3-84c520b36189.png)
+![image](https://user-images.githubusercontent.com/53785487/168688107-ae3a4dbf-c51a-43cb-a4e6-7ca9a2759532.png)
 
-![image](https://user-images.githubusercontent.com/53785487/167514053-e58fdb50-6a18-45d7-856f-f395fd05b96c.png)
+![image](https://user-images.githubusercontent.com/53785487/168688205-00d334d2-197f-46f8-a886-3445bbf28ce9.png)
 
 ### Benefícios
 
