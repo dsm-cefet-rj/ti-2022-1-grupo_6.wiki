@@ -26,9 +26,23 @@
 
 ![image](https://user-images.githubusercontent.com/15125899/169906707-68cd59df-0bad-48cc-8487-c103392bfd45.png)
 
-# Plano de Qualidade
+# Plano de Qualidade Etapa desenvolvimento
 ## Padrões
 
 - Utilização de Boas Práticas de programação
 - Entregas dividida por etapas
 - Identificação e Resolução rápida de Bugs e Erros
+- Utilização da metodologia SCRUM
+
+# Plano de Qualidade Etapa de Implementação
+
+- Entrega garantida da quantia devida ao vendedor.
+- Plataforma segmentada de forma específica para o consumidor.
+- Qualidade do Servidor
+- Foco na experiência do usuário.
+- Atendimento especializado e atencioso, com foco na criação de relacionamentos.
+- Possibilidade do vendedor promover o próprio produto
+- O usuário pode ser comprador e vendedor através da mesma conta.
+- Disponibilização de informações sobre produtos, com foco nos destaques.
+- Taxas iniciais baixas comparada ao mercado.
+
