@@ -2,7 +2,7 @@
 - Devs (R$ 24.000,00).
 - Servidor (R$ 0,00).
 
-# Riscos do Desenvolvimento:
+## Riscos do Desenvolvimento:
 
 - Efetividade da equipe de desenvolvimento.
 - Estabilidade e qualidade do servidor.
@@ -14,7 +14,7 @@
 - Servidor (R$ 1.116,07).
 - Google ads (R$ 15.930,43).
 
-# Riscos da manutenção:
+## Riscos da manutenção:
 
 - Estabilidade do Servidor.
 - Possibilidade de Fraudes.
