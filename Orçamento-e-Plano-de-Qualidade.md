@@ -1,4 +1,4 @@
-# Orçamento do Projeto 
+__# Orçamento do Projeto 
 
 Investimento Inicial: Devs (R$ 24.000,00). 
 
@@ -10,5 +10,4 @@ Pessoas:  Devs (R$ 144.000,00)
 
 # Plano de Qualidade
 ## Padroes
-### Captura e Resolução de Bugs 
 
