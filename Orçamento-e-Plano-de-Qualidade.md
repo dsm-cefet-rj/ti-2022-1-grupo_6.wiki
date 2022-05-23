@@ -2,12 +2,14 @@
 - Devs (R$ 24.000,00).
 - Servidor (R$ 0,00).
 
+![image](https://user-images.githubusercontent.com/15125899/169904349-a825ea0b-f4f6-4d21-a5cf-76543e6f04cc.png)
+
 ## Riscos do Desenvolvimento:
 
 - Efetividade da equipe de desenvolvimento.
 - Estabilidade e qualidade do servidor.
 
-![image](https://user-images.githubusercontent.com/15125899/169906643-e6f02a39-eeeb-4585-8bb8-599ff49afee3.png)
+![image](https://user-images.githubusercontent.com/15125899/169907524-e18dde09-7b5c-4e29-b306-d86465876415.png)
 
 # Manutenção da plataforma: 
 
@@ -15,9 +17,7 @@
 - Servidor (R$ 1.116,07).
 - Google ads (R$ 15.930,43).
 
-![image](https://user-images.githubusercontent.com/15125899/169904349-a825ea0b-f4f6-4d21-a5cf-76543e6f04cc.png)
-
-## Riscos da manutenção:
+## Riscos da implementação:
 
 - Estabilidade do Servidor.
 - Possibilidade de Fraudes.
