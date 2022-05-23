@@ -7,6 +7,8 @@
 - Efetividade da equipe de desenvolvimento.
 - Estabilidade e qualidade do servidor.
 
+![image](https://user-images.githubusercontent.com/15125899/169906643-e6f02a39-eeeb-4585-8bb8-599ff49afee3.png)
+
 # Manutenção da plataforma: 
 
 - Devs (R$ 144.000).
@@ -21,6 +23,8 @@
 - Possibilidade de Fraudes.
 - Concorrência de outras lojas parecidas e bem estabelecidas no mercado como Magazine  Luíza e Olx.
 - Difícil migração de clientes que utilizam o serviço de concorrentes.
+
+![image](https://user-images.githubusercontent.com/15125899/169906707-68cd59df-0bad-48cc-8487-c103392bfd45.png)
 
 # Plano de Qualidade
 ## Padrões
