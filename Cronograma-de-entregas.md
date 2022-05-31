@@ -1,6 +1,6 @@
 # Cronograma
 
-![image](https://user-images.githubusercontent.com/53785487/168687432-62ff298c-addf-4c20-99cd-f06cad30ba57.png)
+![Tabela GPTI - Tech Buy - Cronograma-1](https://user-images.githubusercontent.com/15125899/171073928-216eda63-483c-4644-84c2-6182c0e970ad.png)
 
 # EAP (WBS)
 
