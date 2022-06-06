@@ -13,6 +13,19 @@ Sala de aula: A sala de aula é utilizada pelo costume e praticidade de todos os
 
 * GitHub wiki: O GitHub Wiki funciona realmente como sua proposta inicial, um repositório onde armazena as versões dos arquivos e documentos. A escolha dessa plataforma foi devido à qualidade do site e a comodidade dos Desenvolvedores. A ideia de utilizar uma plataforma que esteja na zona de conforto dos devs vem pelo princípio de diminuir o conhecimento necessário para executar o projeto e evitar que o foco seja desviado da elaboração do código em sí. 
 
+Boas práticas para a execução do projeto acontecer da melhor forma possível:
+
+* As reuniões de alinhamento devem focar apenas em regras de negócio e não na elaboração do código em sí, além disso, o tempo máximo seria de 30 minutos;
+
+* Toda e qualquer desentendimento na equipe deve ser resolvido no momento do surgimento do mesmo, para que o clima interno seja preservado;
+
+* Feedbacks construtivos e elogios são muito bem-vindos e os gerentes precisam estimular essa prática através do exemplo.
+
+* De preferência, as pautas das reuniões precisam ser divulgadas com antecedência (pelo menos 24h antes) para que a equipe consiga se preparar e fazer com que a conversa seja mais eficiente;
+
+* A duração da Sprint precisa ser no máximo em 1 hora para diminuir as chances dos desenvolvedores se sentirem exaustos..
+
+
 ![image](https://user-images.githubusercontent.com/15125899/172258404-1de8d471-e7eb-4e83-b3f3-923c0d3f06b8.png)
 
 ## Riscos
