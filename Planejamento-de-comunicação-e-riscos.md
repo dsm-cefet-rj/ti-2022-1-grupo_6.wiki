@@ -18,9 +18,14 @@ Sala de aula: A sala de aula é utilizada pelo costume e praticidade de todos os
 ## Riscos
 ### EAR
 
-![image](https://user-images.githubusercontent.com/15125899/172258505-d4d5f051-4128-48be-9908-cefad2cccef7.png)
+![image](https://user-images.githubusercontent.com/15125899/172264273-13cb3709-835f-49ea-97e0-7ad247fd7595.png)
 
 ## Definição de Probabilidade e Impacto
 
 ![image](https://user-images.githubusercontent.com/15125899/172263833-682aeeac-ad6f-48ed-8316-dcd981e80427.png)
+
+
+## Análise Qualitativa dos Riscos
+
+![image](https://user-images.githubusercontent.com/15125899/172264370-570c97ff-fd1f-4a59-89fd-8c42f1597797.png)
 
