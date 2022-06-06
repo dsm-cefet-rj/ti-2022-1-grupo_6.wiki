@@ -4,4 +4,6 @@
 
 # EAP (WBS)
 
-![image](https://user-images.githubusercontent.com/53785487/168687367-40f20911-28ea-4c2f-b5d9-c855d2baf4ca.png)
+![My First Board(1)](https://user-images.githubusercontent.com/15125899/172263304-f896f79e-1cbb-45f8-aeea-d6f174b5b1cd.jpg)
+
+[Link para o board completo](https://miro.com/app/board/uXjVOvZ_1y8=/)
