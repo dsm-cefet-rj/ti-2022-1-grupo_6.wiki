@@ -4,7 +4,7 @@
 
 # Report de Comunicações
 
-![image](https://user-images.githubusercontent.com/15125899/176043545-f06edce0-cb99-484e-aefd-dcbc930f6fb6.png)
+![image](https://user-images.githubusercontent.com/15125899/176045431-33737479-3edb-424e-99e9-b1711d02169d.png)
 
 ## Report de Qualidade
 
