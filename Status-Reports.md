@@ -5,12 +5,14 @@
 
 ### 03/07/22
 
-Valor Planejado | R$ 66.461,54
+Valor Planejado | R$ 8.307,69
 -- | --
-Custo Real | R$ 2.000,00
-Valor Agregado | R$ 33.230,77
-IDC | 16,6154
-IDP | 33,2308
+Custo Real | R$ 1.920,00
+Valor Agregado | R$ 4.153,85
+IDC | 2,1635
+IDP | 4,3269
+
+
 
 
 
@@ -55,3 +57,4 @@ No plano de qualidade, foram estabelecidadas as seguintes metas: utilização de
 
 https://www.youtube.com/watch?v=HoJK2SBCjA4
 
+- Adicionar Produto não funcionou
