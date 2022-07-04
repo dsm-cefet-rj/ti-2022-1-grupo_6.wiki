@@ -3,10 +3,18 @@
 |---------|---------|--------|
 |![Tabela GPTI - Tech Buy - Status Report-1](https://user-images.githubusercontent.com/15125899/173450545-72d1bdd8-083d-49d4-a40a-4fdf3aa7debf.png)|![Tabela GPTI - Tech Buy - Status Report-1](https://user-images.githubusercontent.com/15125899/176042629-65cf2c30-04f0-4b83-9db2-0c9e155644f2.png)|![statusreport](https://user-images.githubusercontent.com/15125899/177194230-a701249f-8c8c-4072-b145-01421db7ebd2.png)|
 
-# Valores
-| 13/6/22 | 27/6/22 |03/07/22|
-|---------|---------|--------|
-|-|-||
+### 03/07/22
+
+Valor Planejado | R$ 66.461,54
+-- | --
+Custo Real | R$ 2.000,00
+Valor Agregado | R$ 33.230,77
+IDC | 16,6154
+IDP | 33,2308
+
+
+
+
 # Report de Comunicações
 
 ![image](https://user-images.githubusercontent.com/15125899/176045431-33737479-3edb-424e-99e9-b1711d02169d.png)
