@@ -1,10 +1,32 @@
 # Status Reports
-
-![Tabela GPTI - Tech Buy - Status Report-1](https://user-images.githubusercontent.com/15125899/176042629-65cf2c30-04f0-4b83-9db2-0c9e155644f2.png)
+| 13/6/22 | 27/6/22 |03/07/22|
+|---------|---------|--------|
+|![Tabela GPTI - Tech Buy - Status Report-1](https://user-images.githubusercontent.com/15125899/173450545-72d1bdd8-083d-49d4-a40a-4fdf3aa7debf.png)|![Tabela GPTI - Tech Buy - Status Report-1](https://user-images.githubusercontent.com/15125899/176042629-65cf2c30-04f0-4b83-9db2-0c9e155644f2.png)|![Tabela GPTI - Tech Buy - Status Report-1](https://user-images.githubusercontent.com/15125899/176042629-65cf2c30-04f0-4b83-9db2-0c9e155644f2.png)|
 
 # Report de Comunicações
 
 ![image](https://user-images.githubusercontent.com/15125899/176045431-33737479-3edb-424e-99e9-b1711d02169d.png)
+
+# Listas de presença Status Reports
+### 13/6/22 
+A comunicação foi feita através do Whatsapp e Discord
+### 27/6/22 
+A comunicação foi feita através do Whatsapp e Discord
+### 03/07/22
+A comunicação foi feita através do Whatsapp e Teams, a chama no Teams gerou a seguinte lista de presença.
+
+Resumo da Reunião |   |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | --
+Número Total de Participantes | 3 |   |   |   |   |   |   |  
+Título da Reunião | General |   |   |   |   |   |   |  
+Hora de início da reunião | 7/2/2022 | 5:04:23 PM |   |   |   |   |   |  
+Hora de Término da Reunião | 7/2/2022 | 5:21:06 PM |   |   |   |   |   |  
+Id da Reunião | 3d47ee5d-a8b2-4912-a4da-d04fed9462b8 |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |  
+Nome Completo | Horário de Entrada | Horário de Saída | Duração | Email | Função | ID do participante (UPN) |   |  
+NICOLAS VYCAS NERY | 7/2/2022 | 5:04:23 PM | 7/2/2022 | 5:21:06 PM | 16m 42s | nicolas.nery@aluno.cefet-rj.br | Organizador | 18675574797@cefet-rj.br
+FELIPE ANTONIO NIETO CURCIO | 7/2/2022 | 5:04:46 PM | 7/2/2022 | 5:21:06 PM | 16m 19s | felipe.curcio@aluno.cefet-rj.br | Participante | 16391008736@cefet-rj.br
+MARCUS VINICIUS GOMES DE OLIVEIRA | 7/2/2022 | 5:04:47 PM | 7/2/2022 | 5:21:05 PM | 16m 17s | marcus.vinicius@aluno.cefet-rj.br | Participante | 17281162790@cefet-rj.br
 
 ## Report de Qualidade
 
@@ -14,3 +36,10 @@ No plano de qualidade, foram estabelecidadas as seguintes metas: utilização de
 -  Entregas dividida por etapas: As etapas estão sendo cumpridas conforme o estipulado, sendo controladas através do status report.
 -   Identificação e Resolução rápida de Bugs e Erros: Os bugs e erros estão sendo resolvidos pelos próprios desenvolvedores semanalmente conforme as entregas.
 -  Utilização da metodologia SCRUM: A metodologia está sendo seguida de forma adptada utilizando apenas as sprints semanais."
+
+# Testes Exploratórios 
+
+### Teste Exploratório - 03/07/22
+
+https://www.youtube.com/watch?v=HoJK2SBCjA4
+
