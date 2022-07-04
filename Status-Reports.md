@@ -6,7 +6,7 @@
 # Valores
 | 13/6/22 | 27/6/22 |03/07/22|
 |---------|---------|--------|
-||||
+|-|-||
 # Report de Comunicações
 
 ![image](https://user-images.githubusercontent.com/15125899/176045431-33737479-3edb-424e-99e9-b1711d02169d.png)
