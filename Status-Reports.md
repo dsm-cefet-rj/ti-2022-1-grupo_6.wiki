@@ -58,3 +58,11 @@ No plano de qualidade, foram estabelecidadas as seguintes metas: utilização de
 https://www.youtube.com/watch?v=HoJK2SBCjA4
 
 - Adicionar Produto não funcionou
+
+### Teste Exploratório - 11/07/22
+
+https://youtu.be/elLsdW53cfI
+
+- Adicionar Produto não funcionou
+- Favoritos não funcionou
+- Finalizar compra não funcionou
