@@ -42,6 +42,8 @@ NICOLAS VYCAS NERY | 7/2/2022 | 5:04:23 PM | 7/2/2022 | 5:21:06 PM | 16m 42s | n
 FELIPE ANTONIO NIETO CURCIO | 7/2/2022 | 5:04:46 PM | 7/2/2022 | 5:21:06 PM | 16m 19s | felipe.curcio@aluno.cefet-rj.br | Participante | 16391008736@cefet-rj.br
 MARCUS VINICIUS GOMES DE OLIVEIRA | 7/2/2022 | 5:04:47 PM | 7/2/2022 | 5:21:05 PM | 16m 17s | marcus.vinicius@aluno.cefet-rj.br | Participante | 17281162790@cefet-rj.br
 
+### 11/07/22
+
 ## Report de Qualidade
 
 No plano de qualidade, foram estabelecidadas as seguintes metas: utilização de boas práticas de programação, entregas divididas por etapas, identificação e resoluçõa rápida de Bugs e Erros e utilização da metodologia SCRUM.
