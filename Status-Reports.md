@@ -1,7 +1,7 @@
 # Status Reports
 | 13/6/22 | 27/6/22 |03/07/22|11/07/22|
 |---------|---------|--------|--------|
-|![Tabela GPTI - Tech Buy - Status Report-1](https://user-images.githubusercontent.com/15125899/173450545-72d1bdd8-083d-49d4-a40a-4fdf3aa7debf.png)|![Tabela GPTI - Tech Buy - Status Report-1](https://user-images.githubusercontent.com/15125899/176042629-65cf2c30-04f0-4b83-9db2-0c9e155644f2.png)|![statusreport](https://user-images.githubusercontent.com/15125899/177194230-a701249f-8c8c-4072-b145-01421db7ebd2.png)||
+|![Tabela GPTI - Tech Buy - Status Report-1](https://user-images.githubusercontent.com/15125899/173450545-72d1bdd8-083d-49d4-a40a-4fdf3aa7debf.png)|![Tabela GPTI - Tech Buy - Status Report-1](https://user-images.githubusercontent.com/15125899/176042629-65cf2c30-04f0-4b83-9db2-0c9e155644f2.png)|![statusreport](https://user-images.githubusercontent.com/15125899/177194230-a701249f-8c8c-4072-b145-01421db7ebd2.png)|![Tabela-GPTI-Tech-Buy-Status-Report-Valor](https://user-images.githubusercontent.com/15125899/178363067-0ee4233c-391e-4036-99b9-7cab9f4f2da6.png)|
 
 ### 03/07/22
 
@@ -17,10 +17,11 @@ IDP | 4,3269
 
 Valor Planejado | R$ 8.307,69
 -- | --
-Custo Real | R$ 1.920,00
+Custo Real | R$ 2.520,00
 Valor Agregado | R$ 4.153,85
-IDC | 2,1635
-IDP | 4,3269
+IDC | 1,6484
+IDP | 3,2967
+
 
 
 
