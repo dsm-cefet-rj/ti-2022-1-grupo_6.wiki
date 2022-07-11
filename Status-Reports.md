@@ -76,3 +76,8 @@ https://youtu.be/elLsdW53cfI
 - Adicionar Produto não funcionou
 - Favoritos não funcionou
 - Finalizar compra não funcionou
+
+# Analise Qualitativa dos Riscos									
+### 11/07/2022
+![Tabela-GPTI-Tech-Buy-Riscos](https://user-images.githubusercontent.com/15125899/178364193-a4f78f54-a49d-4aee-a4b7-6e72f9f22d89.png)
+
