@@ -81,3 +81,7 @@ https://youtu.be/elLsdW53cfI
 ### 11/07/2022
 ![Tabela-GPTI-Tech-Buy-Riscos](https://user-images.githubusercontent.com/15125899/178364193-a4f78f54-a49d-4aee-a4b7-6e72f9f22d89.png)
 
+# Partes interessadas	
+			
+![Tabela-GPTI-Tech-Buy-Partes-interessadas](https://user-images.githubusercontent.com/15125899/178369105-096371f8-da38-47c0-8183-5661175935bc.png)
+	
